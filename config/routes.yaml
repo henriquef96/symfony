@@ -1,11 +1,7 @@
-# Definindo as rotas para os controladores no Symfony, o arquivo `routes.yaml` é utilizado para mapear as URLs para os métodos dos controladores. No exemplo fornecido, temos duas rotas configuradas:
-
-# 1. first_controller: Esta rota é acessada através do caminho 'public/first_controller' e está associada ao método 'index' do 'AppController'. Quando um usuário acessar essa URL, o método 'index' será executado.
 first_controller:
-    path: /first_controller
+    path: /first
     controller: App\Controller\AppController::index
 
-# 2. second_controller: Esta rota é mais dinâmica, pois inclui um parâmetro '{name}' na URL. Quando um usuário acessar uma URL como '/second_controller/Henrique', o valor "Henrique" será passado como argumento para o método 'secondcontroller' do 'AppController'. Isso permite que o método processe a entrada de forma personalizada com base no nome fornecido.
 second_controller:
-    path: /second_controller/{name}
+    path: /second/{name}
     controller: App\Controller\AppController::secondcontroller

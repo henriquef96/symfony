@@ -1,22 +1,30 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}My Symfony App{% endblock %}</title>
-</head>
-<body>
-    <header>
-        <h1>{% block header %}My Symfony App{% endblock %}</h1>
-    </header>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>
+			{% block title %}My Symfony App
+			{% endblock %}
+		</title>
 
-    <main>
-        {% block content %}
-        {% endblock %}
-    </main>
+		{% block stylesheets %}
+		{% endblock %}
 
-    <footer>
-        <p>&copy; 2023 My Symfony App. All rights reserved.</p>
-    </footer>
-</body>
+		{% block javascripts %}
+		{% endblock %}
+	</head>
+	<body>
+		<header>
+			{% block header %}{% endblock %}
+		</header>
+
+		<main>
+			{% block content %}{% endblock %}
+		</main>
+
+		<footer>
+			<p>&copy; 2023 My Symfony App. All rights reserved.</p>
+		</footer>
+	</body>
 </html>
